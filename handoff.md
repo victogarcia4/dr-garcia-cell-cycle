@@ -4,7 +4,7 @@
 
 [Production](https://dr-garcia-cell-cycle.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-cell-cycle)
 
-[Chapter 3 Cells](https://dr-garcia-chapter-3.netlify.app/) has three lessons. The header links to [Cell Organelles](https://dr-garcia-cell-organelles.netlify.app/), [Membrane Transport](https://dr-garcia-membrane-transport.netlify.app/), and the chapter home. Keep lesson navigation within Chapter 3.
+[Chapter 3 Cells](https://dr-garcia-composite-cell.netlify.app/) has three lessons. The header links to [Cell Organelles](https://dr-garcia-cell-organelles.netlify.app/), [Membrane Transport](https://dr-garcia-membrane-transport.netlify.app/), and the chapter home. Keep lesson navigation within Chapter 3.
 
 The instructor portrait is 30% smaller in both dimensions in the footer (4.9 rem) and closing credits (161 pixels at 1080p). The current master and upload ZIP stay local. The repository contains the 720p web video and source.
 
