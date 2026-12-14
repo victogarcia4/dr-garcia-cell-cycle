@@ -1,6 +1,6 @@
 # Cell Cycle
 
-[Open the lesson](https://dr-garcia-cell-cycle.netlify.app/) · [Chapter 4 Metabolism](https://dr-garcia-chapter-4.netlify.app/)
+[Open the lesson](https://dr-garcia-cell-cycle.netlify.app/) · [Chapter 3 Cells](https://dr-garcia-chapter-3.netlify.app/)
 
 Follow a model animal cell through interphase, mitosis and cytokinesis. Count chromosomes and chromatids as the cell divides.
 

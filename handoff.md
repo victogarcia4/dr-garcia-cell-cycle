@@ -1,10 +1,10 @@
 # Cell Cycle handoff
 
-## Six-lesson navigation · December 14, 2026
+## Chapter 3 navigation · December 14, 2026
 
-[Production](https://dr-garcia-cell-cycle.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-cell-cycle) · [Release snapshot](https://6b2028ae901af71aede619b7--dr-garcia-cell-cycle.netlify.app/)
+[Production](https://dr-garcia-cell-cycle.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-cell-cycle)
 
-[Chapter 4 Metabolism](https://dr-garcia-chapter-4.netlify.app/) lists five lessons including [DNA Replication](https://dr-garcia-dna-replication.netlify.app/). [Cell Cycle](https://dr-garcia-cell-cycle.netlify.app/) belongs to Chapter 3. Each lesson header links to the other five lessons and the Chapter 4 home. The current page is marked.
+[Chapter 3 Cells](https://dr-garcia-chapter-3.netlify.app/) has two lessons. The header links to [Membrane Transport](https://dr-garcia-membrane-transport.netlify.app/) and the chapter home. Keep lesson navigation within Chapter 3.
 
 The instructor portrait is 30% smaller in both dimensions in the footer (4.9 rem) and closing credits (161 pixels at 1080p). The current master and upload ZIP stay local. The repository contains the 720p web video and source.
 
