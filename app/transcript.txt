@@ -1,0 +1,67 @@
+Cell Cycle · Dr. Victor Garcia Martinez
+Descriptive transcript
+
+00:00  The cell cycle
+[Visual] Four duplicated chromosomes line up between two spindle poles. The film rewinds to a growing cell.
+
+00:01  How does one skin cell give rise to two cells, each with a complete set of chromosomes?
+00:06  The cell grows, copies its DNA, and then distributes the copies.
+00:10  Follow four chromosomes in this model. A typical human body cell has forty-six.
+
+00:16  Growth in G1
+[Visual] The cell grows around a violet nucleus filled with four loose strands of chromatin.
+
+00:17  Most of the cycle is spent in interphase. The cell is active throughout this time.
+00:22  During the first gap phase, called G1, the cell grows and makes proteins and organelles.
+00:28  Inside the nucleus, the DNA is loosely packed as chromatin.
+00:32  Signals help regulate whether the cell continues toward division. Some cells leave the cycle and enter a resting state called G0.
+
+00:41  Copy and prepare
+[Visual] The four threads double into four pairs. Two centrosomes appear beside the nucleus.
+
+00:41  During S phase, the cell copies its DNA. Each chromosome now consists of two sister chromatids.
+00:48  The amount of DNA doubles. Our model still has four chromosomes, now with eight chromatids in all.
+00:55  During G2, growth continues and the cell prepares for division.
+00:59  A checkpoint can delay entry into mitosis if copying is incomplete or the DNA is damaged.
+
+01:06  Prophase
+[Visual] Four X-shaped chromosomes condense. The nuclear envelope breaks down as the two poles move apart.
+
+01:07  As mitosis begins, the chromatin condenses into distinct chromosomes.
+01:12  Each duplicated chromosome has two sisters joined most closely at the centromere.
+01:17  The centrosomes move apart as the spindle forms. The nucleolus fades and the nuclear envelope breaks down.
+01:24  Spindle fibers attach to structures called kinetochores at the centromeres.
+
+01:29  Metaphase
+[Visual] Four duplicated chromosomes align at the middle. Spindle fibers connect the sisters to opposite poles.
+
+01:30  The duplicated chromosomes line up midway between the two spindle poles.
+01:34  Look at one chromosome. Its sister chromatids are attached to fibers from opposite poles.
+01:40  The spindle checkpoint can delay separation if a kinetochore is unattached.
+01:45  With proper attachments, the cell can move into anaphase.
+
+01:49  Anaphase
+[Visual] Each set of four moves to a different pole. The cell lengthens and begins to pinch in at its middle.
+
+01:50  The links holding the sister chromatids together are released.
+01:53  As soon as the sisters separate, each one counts as an individual chromosome.
+01:58  Spindle fibers shorten as one complete set moves toward each pole. The cell elongates.
+02:04  Late in anaphase, the cell surface begins to pinch inward. Cytokinesis has started.
+
+02:10  Telophase
+[Visual] Two envelopes surround the separated sets. The chromosomes loosen into threads and the furrow deepens.
+
+02:11  At opposite ends of the cell, two sets of four chromosomes have arrived.
+02:15  A nuclear envelope forms around each set. The spindle disassembles.
+02:20  Chromosomes loosen back into chromatin, and nucleoli reappear.
+02:24  Mitosis has divided the nuclear material. The two nuclei still share some cytoplasm.
+
+02:31  Cytokinesis
+[Visual] A contractile ring narrows the bridge until two daughter cells separate. Each nucleus contains four chromosomes.
+
+02:31  In this animal cell, a ring of actin and myosin tightens beneath the membrane.
+02:36  The indentation, called a cleavage furrow, deepens until only a narrow bridge remains.
+02:42  The bridge separates. Each daughter cell has one nucleus and a complete set of four chromosomes in our model.
+02:49  Remember the distinction. DNA was copied during interphase, the copies separated during mitosis, and cytokinesis divided the cytoplasm.
+
+[Closing credits] Created by Dr. Victor Garcia Martinez, MSN-FNP, RN, Associate Professor, Lone Star College-North Harris. Narrated with Kokoro af_heart.
